@@ -1,0 +1,19 @@
+{
+  "total_budget": null,
+  "categories": [
+    { "name": "Venue & Reception", "planned": null, "actual": 0, "notes": "" },
+    { "name": "Catering", "planned": null, "actual": 0, "notes": "" },
+    { "name": "Photo & Video", "planned": null, "actual": 0, "notes": "" },
+    { "name": "Florals", "planned": null, "actual": 0, "notes": "" },
+    { "name": "Attire", "planned": null, "actual": 0, "notes": "" },
+    { "name": "Music / DJ", "planned": null, "actual": 0, "notes": "" },
+    { "name": "Stationery", "planned": null, "actual": 0, "notes": "" },
+    { "name": "Transportation", "planned": null, "actual": 0, "notes": "" },
+    { "name": "Hair & Makeup", "planned": null, "actual": 0, "notes": "" },
+    { "name": "Cake", "planned": null, "actual": 0, "notes": "" },
+    { "name": "Lighting & Rentals", "planned": null, "actual": 0, "notes": "" },
+    { "name": "Misc / Contingency", "planned": null, "actual": 0, "notes": "" }
+  ],
+  "payments": [],
+  "updated_at": "2026-06-29"
+}

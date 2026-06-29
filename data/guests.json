@@ -1,0 +1,11 @@
+{
+  "guests": [],
+  "summary": {
+    "total_invited": 0,
+    "rsvp_yes": 0,
+    "rsvp_no": 0,
+    "rsvp_pending": 0,
+    "plus_ones_confirmed": 0
+  },
+  "updated_at": "2026-06-29"
+}

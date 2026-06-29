@@ -1,0 +1,8 @@
+# Sensitive / local only
+.env
+*.token
+secrets/
+
+# OS
+.DS_Store
+Thumbs.db

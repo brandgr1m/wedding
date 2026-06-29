@@ -1,0 +1,21 @@
+{
+  "vendors": [],
+  "categories": [
+    "venue", "photographer", "videographer", "caterer", "florist",
+    "dj", "band", "officiant", "hair_makeup", "stationery",
+    "transportation", "cake", "lighting", "rentals", "other"
+  ],
+  "status_values": [
+    "candidate",
+    "outreach_drafted",
+    "outreach_sent",
+    "in_conversation",
+    "meeting_scheduled",
+    "proposal_received",
+    "negotiating",
+    "booked",
+    "declined",
+    "rejected"
+  ],
+  "updated_at": "2026-06-29"
+}

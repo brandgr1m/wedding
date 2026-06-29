@@ -1,0 +1,16 @@
+{
+  "couple": {
+    "person1": { "name": "Anthony Beherya", "email": "beheryanthony@gmail.com" },
+    "person2": { "name": "TBD", "email": "ssalib30@gmail.com" }
+  },
+  "date": null,
+  "date_range": "September or October 2027",
+  "venue": null,
+  "city": "Chicago, IL",
+  "guest_count_estimate": null,
+  "budget_total": null,
+  "style": null,
+  "ceremony_type": null,
+  "reception_type": null,
+  "updated_at": "2026-06-29"
+}
