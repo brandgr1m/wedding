@@ -1,5 +1,82 @@
 {
-  "vendors": [],
+  "vendors": [
+    {
+      "id": "v001",
+      "name": "Loft Lucia",
+      "category": "venue",
+      "status": "outreach_drafted",
+      "score": 9.4,
+      "contact": {
+        "name": "Rebecca",
+        "email": null,
+        "phone": null,
+        "website": "https://www.loftlucia.com",
+        "instagram": "@loftlucia"
+      },
+      "pricing": {
+        "quoted": null,
+        "venue_fee_range": "$5,000–$5,999",
+        "deposit_amount": null,
+        "deposit_paid": false,
+        "deposit_date": null,
+        "balance_amount": null,
+        "balance_due_date": null,
+        "total_contracted": null
+      },
+      "contract": {
+        "status": "none",
+        "signed_date": null
+      },
+      "outside_catering": true,
+      "capacity_seated": 120,
+      "neighborhood": "West Loop",
+      "notes": "Score 9.4/10. Fully allows outside catering with on-site commercial kitchen. Exposed brick, rooftop terrace, metallic chandeliers. 25 WeddingWire reviews, all positive. Staff contact Rebecca mentioned repeatedly. Rain plan documented. Top recommendation.",
+      "outreach_sent": false,
+      "outreach_date": null,
+      "last_contact_date": null,
+      "last_contact_by": null,
+      "added_at": "2026-06-29",
+      "updated_at": "2026-06-29"
+    },
+    {
+      "id": "v002",
+      "name": "The Penthouse Hyde Park",
+      "category": "venue",
+      "status": "outreach_drafted",
+      "score": 7.9,
+      "contact": {
+        "name": null,
+        "email": null,
+        "phone": null,
+        "website": "https://www.penthousehydepark.com",
+        "instagram": null
+      },
+      "pricing": {
+        "quoted": null,
+        "venue_fee_range": "$5,500–$9,000",
+        "deposit_amount": null,
+        "deposit_paid": false,
+        "deposit_date": null,
+        "balance_amount": null,
+        "balance_due_date": null,
+        "total_contracted": null
+      },
+      "contract": {
+        "status": "none",
+        "signed_date": null
+      },
+      "outside_catering": "approved_list_only",
+      "capacity_seated": 150,
+      "neighborhood": "Hyde Park",
+      "notes": "Score 7.9/10. Outside caterers allowed from approved list (6 vendors) on case-by-case basis. No outside alcohol — all bar must run through venue. Art deco rooftop with Lake Michigan + skyline views. Hyde Park = 25 min south of downtown. Confirm caterer is approvable before committing.",
+      "outreach_sent": false,
+      "outreach_date": null,
+      "last_contact_date": null,
+      "last_contact_by": null,
+      "added_at": "2026-06-29",
+      "updated_at": "2026-06-29"
+    }
+  ],
   "categories": [
     "venue", "photographer", "videographer", "caterer", "florist",
     "dj", "band", "officiant", "hair_makeup", "stationery",
