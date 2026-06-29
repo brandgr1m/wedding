@@ -8,8 +8,8 @@
 | Date | TBD — targeting September or October 2027 |
 | Venue | TBD |
 | City | Chicago, IL |
-| Guest count | TBD |
-| Total budget | TBD |
+| Guest count | 70–120 |
+| Total budget | $40,000–$50,000 |
 | Style / vibe | TBD |
 
 ---
