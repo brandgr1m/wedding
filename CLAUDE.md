@@ -28,7 +28,7 @@
 
 ## Data & System
 
-All live wedding data lives in this GitHub repo: **https://github.com/tarmacjupiter/wedding**
+All live wedding data lives in this GitHub repo: **https://github.com/brandgr1m/wedding**
 
 | File | What it tracks |
 |---|---|
